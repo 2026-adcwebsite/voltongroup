@@ -525,6 +525,17 @@ section#slider .main-slider-button-next.swiper-button-disabled,
     width: 66%;
   }
 }
+/* Hapesira mes slider dhe About ne mobile */
+@media only screen and (max-width: 767px) {
+  #slider .swiper-slide {
+    height: 70vh !important;
+  }
+
+  section#about-us {
+    padding-top: 25px !important;
+    margin-top: 0 !important;
+  }
+}
 
 /* 4.3 About Section
 /*----------------------------------------------*/
