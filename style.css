@@ -867,8 +867,8 @@ iconify-icon.quote {
   /* Hero */
   #slider .swiper-slide {
     height: 62vh !important;
-    min-height: 420px;
-    max-height: 600px;
+    min-height: 340px;
+    max-height: 480px;
     background-position: 58% center;
   }
 
