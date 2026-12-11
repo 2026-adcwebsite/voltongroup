@@ -528,11 +528,11 @@ section#slider .main-slider-button-next.swiper-button-disabled,
 /* Hapesira mes slider dhe About ne mobile */
 @media only screen and (max-width: 767px) {
   #slider .swiper-slide {
-    height: 30vh !important;
+    height: 70vh !important;
   }
 
   section#about-us {
-    padding-top: 15px !important;
+    padding-top: 0 !important;
     margin-top: 0 !important;
   }
 }
