@@ -80,8 +80,8 @@ CSS STRUCTURE:
 
 /* Fonts */
 :root {
-  --heading-font: "Syne", sans-serif;
-  --body-font: "Poppins", sans-serif;
+  --heading-font: "Exo", sans-serif;
+  --body-font:"Albert Sans", sans-serif;
 }
 
 /*----------------------------------------------*/
