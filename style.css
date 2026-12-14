@@ -533,18 +533,13 @@ section#slider .main-slider-button-next.swiper-button-disabled,
     min-height: 21.25rem;
     max-height: 30rem;
   }
-  
-@media (max-width: 767px) {
-    .info .location,
-    .info .phone {
-        display: none !important;
-    }
+
 }
   section#about-us {
     padding-top: 10px!important;
     margin-top: 10px !important;
   }
-}
+
 
 /* 4.3 About Section
 /*----------------------------------------------*/
@@ -1052,3 +1047,26 @@ iconify-icon.quote {
   }
 }
 
+@media (max-width: 767px) {
+    .social-links {
+        display: flex !important;
+        flex-wrap: nowrap !important;
+        visibility: visible !important;
+        opacity: 1 !important;
+        gap: 12px;
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+
+    .social-links .social {
+        display: block !important;
+        margin-left: 0 !important;
+    }
+
+    .social-links .social a {
+        display: inline-block !important;
+        color: #ffffff !important;
+        font-size: 12px;
+        visibility: visible !important;
+    }
+}
