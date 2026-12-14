@@ -459,7 +459,6 @@ svg.primary-color-500 {
 
 /* 4.1 Header
 /*----------------------------------------------*/
-
 a.nav-link {
   text-transform: uppercase;
   color: var(--light-black-color);
@@ -850,10 +849,11 @@ iconify-icon.quote {
   }
 
   /* Main navigation */
-  #primary-header {
+ #primary-header {
+
     padding-top: 0.65rem !important;
     padding-bottom: 0.65rem !important;
-  }
+}
 
   #primary-header .navbar-brand {
     max-width: 155px;
@@ -1045,3 +1045,4 @@ iconify-icon.quote {
     overflow-wrap: break-word;
   }
 }
+

@@ -28,6 +28,18 @@
   <link
     href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Syne:wght@400..800&display=swap"
     rel="stylesheet">
+
+    <style>
+  #header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1030;
+    background: #fff;
+  }
+</style>
+
 </head>
 
 <body>
@@ -194,17 +206,18 @@
                 <a class="nav-link active p-0" aria-current="page" href="index.html">Home</a>
               </li>
               <li class="nav-item px-3">
-                <a class="nav-link p-0" href="about.html">About Volton</a>
+                <a class="nav-link p-0" href="#about-us">About Volton</a>
               </li>
               <li class="nav-item px-3">
-                <a class="nav-link p-0" href="services.html">Services</a>
+                <a class="nav-link p-0" href="#services">Services</a>
               </li>
               <li class="nav-item px-3">
-                <a class="nav-link p-0" href="blog.html">Why US</a>
+                <a class="nav-link p-0" href="#feature">Why US</a>
               </li>
-              <li class="nav-item px-3">
-                <a class="nav-link p-0" href="contact.html">Contact</a>
+            <!--   <li class="nav-item px-3">
+                <a class="nav-link p-0" href="#contact-info">Contact</a>
               </li>
+              -->
               <li class="nav-item px-3 dropdown">
                 <a class="nav-link p-0 dropdown-toggle" data-bs-toggle="dropdown" href="#" role="button"
                   aria-expanded="false">More</a>
@@ -215,7 +228,7 @@
                 </ul>
               </li>
               <li class="nav-item ps-3 mt-4 mt-lg-0">
-                <a href="quote.html" class="btn btn-outline-primary py-2 px-4">Contact</a>
+                <a href="#contact-info" class="btn btn-outline-primary py-2 px-4">Contact</a>
               </li>
 
             </ul>
@@ -610,10 +623,10 @@
           <p>© 2026 VOLTONGROUP - All rights reserved</p>
 
         </div>
-        <!-- <div class="col-md-6 text-md-end">
-          <p class="">Free Website Template:<a href="https://templatesjungle.com/" class="text-decoration-underline"
-              target="_blank">TemplatesJungle</a></p>
-        </div> -->
+     <div class="col-md-4 offset-md-2 d-flex justify-content-end gap-4">
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="cookies-policy.html">Cookies</a>
+        </div> 
 
       </footer>
     </div>
