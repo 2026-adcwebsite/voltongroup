@@ -1056,24 +1056,39 @@ iconify-icon.quote {
     }
 
 }
-    /* Show website language links */
-    .social-links {
+  @media (max-width: 767px) {
+
+    /* Hide location and phone */
+    .header-top .info {
+        display: none !important;
+    }
+
+    /* Center language links in mobile header */
+    .header-top .container > .d-flex {
+        justify-content: center !important;
+    }
+
+    /* Show AL / MK / KS */
+    .header-top .social-links {
         display: flex !important;
         flex-wrap: nowrap !important;
-        visibility: visible !important;
-        opacity: 1 !important;
-        gap: 12px;
-        margin: 0 !important;
+        justify-content: center !important;
+        align-items: center !important;
+        width: 100%;
+        gap: 20px;
         padding: 0 !important;
+        margin: 0 !important;
     }
 
-    .social-links .social {
+    .header-top .social-links .social {
         display: block !important;
-        margin-left: 0 !important;
+        margin: 0 !important;
     }
 
-    .social-links .social a {
+    .header-top .social-links a {
         display: inline-block !important;
         color: #ffffff !important;
         font-size: 12px;
+        visibility: visible !important;
     }
+}
