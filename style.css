@@ -1055,12 +1055,6 @@ iconify-icon.quote {
         display: none !important;
     }
 
-
-    @media (max-width: 767px) {
-    .info .location,
-    .info .phone {
-        display: none !important;
-    }
 }
     /* Show website language links */
     .social-links {
@@ -1083,4 +1077,3 @@ iconify-icon.quote {
         color: #ffffff !important;
         font-size: 12px;
     }
-}
