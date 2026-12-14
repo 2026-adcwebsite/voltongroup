@@ -1065,14 +1065,14 @@ iconify-icon.quote {
 
     /* Center language links in mobile header */
     .header-top .container > .d-flex {
-        justify-content: center !important;
+        justify-content: flex end !important;
     }
 
     /* Show AL / MK / KS */
     .header-top .social-links {
         display: flex !important;
         flex-wrap: nowrap !important;
-        justify-content: center !important;
+        justify-content: flex-end !important;
         align-items: center !important;
         width: 100%;
         gap: 20px;
