@@ -1048,6 +1048,21 @@ iconify-icon.quote {
 }
 
 @media (max-width: 767px) {
+
+    /* Hide Location and Phone */
+    .info .location,
+    .info .phone {
+        display: none !important;
+    }
+
+
+    @media (max-width: 767px) {
+    .info .location,
+    .info .phone {
+        display: none !important;
+    }
+}
+    /* Show website language links */
     .social-links {
         display: flex !important;
         flex-wrap: nowrap !important;
@@ -1067,6 +1082,5 @@ iconify-icon.quote {
         display: inline-block !important;
         color: #ffffff !important;
         font-size: 12px;
-        visibility: visible !important;
     }
 }
