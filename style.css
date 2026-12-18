@@ -909,6 +909,7 @@ iconify-icon.quote {
     line-height: 1.15 !important;
     overflow-wrap: normal;
     word-break: normal;
+    margin-top: 50px !important;
 }
 
 #slider p {
