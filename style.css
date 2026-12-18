@@ -788,6 +788,7 @@ iconify-icon.quote {
 
 /* Mobile phones */
 @media (max-width: 575.98px) {
+
   body {
     font-size: 15px;
     overflow-x: hidden;
@@ -818,6 +819,15 @@ iconify-icon.quote {
     line-height: 1.15;
   }
 
+  /* Thyerja e fjalëve të gjata që të mos priten */
+  #slider h2,
+  #slider p,
+  h3.display-5 {
+    overflow-wrap: anywhere;
+    word-break: break-word;
+    hyphens: auto;
+  }
+
   /* Top contact bar */
   .header-top {
     padding-top: 0.5rem !important;
@@ -832,11 +842,15 @@ iconify-icon.quote {
   .header-top .info {
     justify-content: center;
     gap: 0.25rem 0.75rem;
+    flex-wrap: wrap;
+    text-align: center;
   }
 
   .header-top .info li {
     margin-right: 0 !important;
     font-size: 10px !important;
+    white-space: normal;
+    word-break: break-word;
   }
 
   .header-top .social-links {
@@ -844,11 +858,10 @@ iconify-icon.quote {
   }
 
   /* Main navigation */
- #primary-header {
-
+  #primary-header {
     padding-top: 0.65rem !important;
     padding-bottom: 0.65rem !important;
-}
+  }
 
   #primary-header .navbar-brand {
     max-width: 155px;
@@ -863,12 +876,14 @@ iconify-icon.quote {
     height: 32px;
   }
 
-
-
   /* Hero - Mobile */
   #slider .swiper-slide {
-    height: 90vh !important;
-    min-height: 500px;
+    height: auto !important;
+    min-height: 500px;          /* fallback për shfletues të vjetër */
+    min-height: 90svh;          /* lartësia reale e dukshme në mobile */
+    display: flex;
+    align-items: center;
+    padding: 3rem 0;
     background-position: center;
   }
 
@@ -888,7 +903,6 @@ iconify-icon.quote {
     max-width: 100%;
     font-size: clamp(2.15rem, 10vw, 3rem);
     line-height: 1.08;
-    overflow-wrap: break-word;
   }
 
   #slider p {
