@@ -788,7 +788,9 @@ iconify-icon.quote {
 
 /* Mobile phones */
 @media (max-width: 575.98px) {
-
+   #slider .swiper-slide:first-child {
+        min-height: 650px !important;
+    }
   body {
     font-size: 15px;
     overflow-x: hidden;
