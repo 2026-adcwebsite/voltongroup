@@ -787,6 +787,7 @@ iconify-icon.quote {
 }
 
 /* Mobile phones */
+
 @media (max-width: 575.98px) {
    #slider .swiper-slide:first-child {
         min-height: 750px !important;
@@ -931,7 +932,11 @@ iconify-icon.quote {
   .slider-pagination .swiper-pagination-bullet {
     width: 28px;
   }
-
+@media (min-width: 400px) and (max-width: 575.98px) {
+    #slider .swiper-slide .slider-content {
+        margin-top: 35px !important;
+    }
+    }
   /* Statistics */
   #info {
     padding-top: 2.75rem;
