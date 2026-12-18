@@ -893,23 +893,28 @@ iconify-icon.quote {
     padding-right: 1.25rem;
   }
 
-  #slider .swiper-slide .text-start {
-    width: 100%;
-    margin-left: 0;
-    margin-right: 0;
-  }
+  #slider .swiper-slide .slider-content {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    transform: none !important;
+}
+#slider h2 {
+    width: 100% !important;
+    max-width: 100% !important;
+    font-size: 1.9rem !important;
+    line-height: 1.15 !important;
+    overflow-wrap: normal;
+    word-break: normal;
+}
 
-  #slider h2 {
-    max-width: 100%;
-    font-size: clamp(2.15rem, 10vw, 3rem);
-    line-height: 1.08;
-  }
-
-  #slider p {
-    max-width: 100%;
-    font-size: 0.9rem;
-    line-height: 1.55;
-  }
+#slider p {
+    width: 100% !important;
+    max-width: 100% !important;
+    font-size: 0.9rem !important;
+    line-height: 1.5 !important;
+}
 
   #slider .btn {
     font-size: 0.8rem;
