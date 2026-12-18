@@ -789,7 +789,7 @@ iconify-icon.quote {
 /* Mobile phones */
 @media (max-width: 575.98px) {
    #slider .swiper-slide:first-child {
-        min-height: 650px !important;
+        min-height: 600px !important;
     }
   body {
     font-size: 15px;
